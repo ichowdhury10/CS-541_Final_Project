@@ -52,3 +52,13 @@ the gold dialogue-act and domain features.
 C vs. B: +8.3 points (95% CI 6.6 to 10.0). The gate shipped round 1 and blocked rounds 2 to 4.
 
 Data: IBM Doc2Dial v1.0.1 (Feng et al., 2020), CC BY 3.0, downloaded automatically.
+
+## AI Disclosure
+
+We used AI tools, specifically Claude Code (Anthropic) and ChatGPT (OpenAI), to assist with this project. Their use included:
+
+- Formatting and debugging the code in this repository
+- refining parts of the code
+- Generating some of the charts used in the report
+- Assisting with parts of the analysis and evaluation of the experimental results
+- Formatting and proof reading the report
